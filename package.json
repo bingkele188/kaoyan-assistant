@@ -1,0 +1,32 @@
+{
+  "name": "my-app",
+  "module": "index.ts",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "typecheck": "bun run --cwd packages/server typecheck && bun run --cwd packages/client typecheck",
+    "build": "bun run --cwd packages/client build",
+    "start": "bun run packages/server/index.ts",
+    "test": "bun test --cwd packages/server && bun test packages/client/tests/math-markdown.test.ts packages/client/tests/library-state.test.ts",
+    "dev": "bun run index.ts",
+    "format": "prettier --write .",
+    "prepare": "husky"
+  },
+  "devDependencies": {
+    "@types/bun": "latest",
+    "concurrently": "^10.0.7",
+    "husky": "^9.1.7",
+    "lint-staged": "^17.6.2",
+    "prettier": "^3.10.1"
+  },
+  "peerDependencies": {
+    "typescript": "^7"
+  },
+  "workspaces": [
+    "packages/*"
+  ],
+  "dependencies": {
+    "axios": "^1.21.1",
+    "zod": "^4.6.7"
+  }
+}

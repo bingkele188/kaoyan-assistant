@@ -1,0 +1,12 @@
+import { validateResources } from './resource-types';
+import { englishAdditions } from './additional-resources';
+
+const common = { subject: 'english', lastVerifiedDate: '2026-12-10', published: true, featured: true, availability: '已核对 B 站原作者账号、标题及公开目录，接口未标记为付费合集；未逐集验证权限。仅指所链接内容，不代表完整书课免费。' };
+export const englishResources = validateResources([
+    { ...common, id: 'english-tianjing-sentences-001', title: '田静 · 考研英语长难句每日一句合集', type: '视频课程', module: '语法与长难句', englishScope: '英语一', teacher: '田静（发布：考研英语田静）', stages: ['基础', '强化'], description: '原账号发布的长难句分析合集，含英语一真题例句。作为句子结构训练使用；本条按已核对的英语一示例归类，不承诺覆盖英语二或保证分数。', source: 'Bilibili · 考研英语田静', url: 'https://www.bilibili.com/video/BV1mC4y1p7Fh/', tags: ['田静', '长难句', '句子结构', '英语一'], order: 10 },
+    { ...common, id: 'english-tianjing-sentences-002', title: '田静 · 每日一句：2023 英语二 T1-01', type: '视频课程', module: '语法与长难句', englishScope: '英语二', teacher: '田静（发布：考研英语田静）', stages: ['基础', '强化'], description: '原账号对 2023 年英语二阅读句子的单节分析，适合练习长难句拆分。是往年例句训练，不是整套课程或当年预测。', source: 'Bilibili · 考研英语田静', url: 'https://www.bilibili.com/video/BV1e64y1V7jx/', tags: ['田静', '长难句', '英语二', '往年真题'], order: 20 },
+    { ...common, id: 'english-tangchi-reading-001', title: '唐迟 · 阅读方法论：推理判断题技巧与真题（第12节）', type: '视频课程', module: '阅读理解', englishScope: '通用', teacher: '唐迟（发布：唐迟老师）', stages: ['基础', '强化'], description: '官方账号公开的推理判断题专题，来自“26阅读英语·方法论”系列。按阅读方法通用归类，示例难度和题型请对照各自试卷，不等于英语一、二全程课程均免费。', source: 'Bilibili · 唐迟老师', url: 'https://www.bilibili.com/video/BV1fVjtzKEB7/', tags: ['唐迟', '阅读', '推理判断', '方法论'], order: 30 },
+    { ...common, id: 'english-shileipeng-writing-001', title: '石雷鹏 · 25考研30个写作功能句16—30', type: '视频课程', module: '写作', englishScope: '通用', teacher: '石雷鹏（发布：石雷鹏老师）', stages: ['基础', '强化'], description: '原作者公开的往期写作功能句讲解。适合积累通用表达，英语一、二作文要求仍需分别准备；只收录功能句16—30这一公开片段，不代表完整写作班。', source: 'Bilibili · 石雷鹏老师', url: 'https://www.bilibili.com/video/BV1f1421S7MX/', tags: ['石雷鹏', '写作', '功能句', '往期公开课'], order: 40 },
+    { subject: 'english', id: 'english-britishcouncil-grammar-001', title: '倒装条件句 · 官方语法说明与练习', type: '免费资料', module: '语法与长难句', englishScope: '通用', stages: ['基础', '强化'], materialType: '知识总结', description: 'British Council 的倒装条件句说明和互动练习，辅助补齐长难句语法基础。英语原文，非考研专用讲义、非真题答案。', source: 'British Council · LearnEnglish', url: 'https://learnenglish.britishcouncil.org/free-resources/grammar/c1/inversion-conditionals', tags: ['英语', '倒装', '条件句', '语法'], featured: false, order: 50, lastVerifiedDate: '2026-12-10', published: true, availability: '官方免费语法页面及练习；发表评论需登录。站内其他收费课程不在本条免费范围内。' },
+    ...englishAdditions,
+]);
